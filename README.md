@@ -1,5 +1,4 @@
 # CogniHire
-# CogniHire
 
 A hiring assessment platform that evaluates how candidates work with an AI assistant, not only whether their final answer is correct. CogniHire records a candidate's chat session with an LLM, scores the conversation against four cognitive KPIs, and presents recruiters with a ranked, explainable view of each candidate.
 
